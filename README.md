@@ -1,16 +1,16 @@
 # Wimshurst RLC Underdamped Discharge Simulation
 
-This component implements a transient electrodynamic simulation of the voltage decay response for a **Wimshurst electrostatic machine** (\(50\text{ kV}\) initial potential). It models the natural, high-frequency underdamped oscillatory discharge produced when Leyden jars discharge through the system's stray resistance and parasitic inductance.
+This component implements a transient electrodynamic simulation of the voltage decay response for a **Wimshurst electrostatic machine** $\(50\text{ kV}$ initial potential). It models the natural, high-frequency underdamped oscillatory discharge produced when Leyden jars discharge through the system's stray resistance and parasitic inductance.
 
 ## 📊 Visual Output
 
 The script renders a high-precision 2D plot tracking the high-voltage transient timeline:
-* **Underdamped Circuit Curve:** Tracks the rapid, destructive alternating voltage oscillations within a \(3\ \mu\text{s}\) analytical window.
-* **System Metrics:** Displays the decaying wave amplitudes starting from the initial \(50\text{ kV}\) threshold down to stabilization.
+* **Underdamped Circuit Curve:** Tracks the rapid, destructive alternating voltage oscillations within a $3\ \mu\text{s}$ analytical window.
+* **System Metrics:** Displays the decaying wave amplitudes starting from the initial $50\text{ kV}$ threshold down to stabilization.
 
 ## 🛠️ Technical Details & Specifications
 
-* **Mathematical Foundations:** Evaluates the exact time-dependent voltage equation for an underdamped RLC circuit combining initial machine voltage (\(V_0 = 50,000\text{ V}\)), residual loop resistance (\(R = 10.0\ \Omega\)), parasitic inductance (\(L = 2.0\ \mu\text{H}\)), and Leyden jar capacitance (\(C = 100.0\text{ pF}\)).
+* **Mathematical Foundations:** Evaluates the exact time-dependent voltage equation for an underdamped RLC circuit combining initial machine voltage $\(V_0 = 50,000\text{ V}\)$, residual loop resistance $\(R = 10.0\ \Omega\)$, parasitic inductance $\(L = 2.0\ \mu\text{H}\)$, and Leyden jar capacitance $\(C = 100.0\text{ pF}\)$.
 * **Core Dependencies:** `numpy`, `matplotlib`.
 * **Execution Paradigm:** Processes a vectorized, equidistant 1000-point time grid to ensure optimal curve smoothing across the microsecond viewport.
 
